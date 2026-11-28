@@ -1,0 +1,5 @@
+policy,n,true_cov,belief_cov,missed_pct,ledger_ratio,obstacle_leak
+Chao-U@bias,5,99.0526,99.9579,0.9474,1.0000,0
+Chao-U@pending,5,99.0737,99.9368,0.9263,1.0000,0
+Frontier,5,97.1158,99.9895,2.8842,1.0000,0
+Least-Visited_Greedy,5,98.9789,99.9053,1.0211,1.0000,0

@@ -1,0 +1,7 @@
+condition,policy,n_reached_99,n_total,threshold_pct,definition,source
+dense,Chao-U@bias,25,30,99.0,final_coverage_true >= 99.0 - 1e-9,controls_dense/raw_comm_limited@ekf_dense@eps1pct_V2@filter-ci@range5m__Chao-U@bias.csv
+sparse,Chao-U@bias,17,30,99.0,final_coverage_true >= 99.0 - 1e-9,controls_sparse/raw_comm_limited@ekf_sparse@eps1pct_V2@filter-ci@range5m__Chao-U@bias.csv
+dead,Chao-U@bias,20,30,99.0,final_coverage_true >= 99.0 - 1e-9,controls_dead/raw_comm_limited@ekf_dead@eps1pct_V2@filter-ci@range5m__Chao-U@bias.csv
+dense,Frontier,0,30,99.0,final_coverage_true >= 99.0 - 1e-9,main_B/raw_comm_limited@ekf_dense@eps1pct_V2@filter-ci@range5m__Frontier.csv
+sparse,Frontier,0,30,99.0,final_coverage_true >= 99.0 - 1e-9,controls_sparse/raw_comm_limited@ekf_sparse@eps1pct_V2@filter-ci@range5m__Frontier.csv
+dead,Frontier,0,30,99.0,final_coverage_true >= 99.0 - 1e-9,main_B/raw_comm_limited@ekf_dead@eps1pct_V2@filter-ci@range5m__Frontier.csv

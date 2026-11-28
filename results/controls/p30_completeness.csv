@@ -1,0 +1,13 @@
+condition,method,n,n_reach_99,t95_med,cov_finale_med
+dense,Chao-U@bias,30,16,4975.0,99.03157894736842
+dense,Frontier,30,0,7537.0,96.15789473684211
+dense,Chao-U@bias_cap,30,20,5056.0,99.11578947368422
+dead,Chao-U@bias,30,17,4968.0,99.12631578947368
+dead,Frontier,30,0,7318.0,96.15789473684211
+dead,Chao-U@bias_cap,30,13,5205.0,98.91578947368421
+perfect,Chao-U@bias,30,30,2950.0,100.0
+perfect,Frontier,30,30,2701.0,100.0
+perfect,Chao-U@bias_cap,30,30,3148.0,100.0
+sparse,Chao-U@bias,30,17,5061.0,99.06315789473685
+sparse,Frontier,30,0,6652.0,96.34736842105264
+sparse,Chao-U@bias_cap,30,15,5140.0,99.06315789473685

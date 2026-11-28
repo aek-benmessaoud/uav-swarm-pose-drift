@@ -1,0 +1,7 @@
+# Versions of the machine that assembled this repository (Python 3.14.0, Windows)
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.2
+matplotlib==3.10.8
+PyYAML==6.0.3
+pytest==9.0.3

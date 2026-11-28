@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "Frontier exploration in UAV swarms under pose drift: code and data"
+authors:
+  - family-names: Benmessaoud
+    given-names: Abdelkader
+    email: aek.benmessaoud@univ-djelfa.dz
+    affiliation: "University of Djelfa, Djelfa, Algeria"
+  - family-names: Nouri
+    given-names: Nabil Abdelkader
+    email: n.nouri@univ-djelfa.dz
+    affiliation: "University of Djelfa, Djelfa, Algeria"
+  - family-names: Mostefai
+    given-names: Belkacem
+    email: b.mostefai@univ-djelfa.dz
+    affiliation: "University of Djelfa, Djelfa, Algeria"
+license: MIT
+repository-code: "https://github.com/aek-benmessaoud/uav-swarm-pose-drift"
+preferred-citation:
+  type: article
+  title: "Frontier Exploration in UAV Swarms under Pose Drift: Visit-Memory Errors, Revisit Persistence, and Collective Stopping"
+  authors:
+    - family-names: Benmessaoud
+      given-names: Abdelkader
+    - family-names: Nouri
+      given-names: Nabil Abdelkader
+    - family-names: Mostefai
+      given-names: Belkacem
+  status: submitted

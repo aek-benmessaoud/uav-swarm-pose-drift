@@ -1,0 +1,4 @@
+condition,t90_median_K0.1,t90_median_K0.25,t90_median_K0.5,t90_median_K1,t90_median_K2,plateau_spread_pct,outer_dev_pct,plateau_verdict
+dense,3496.5,3396,3726.5,3845.5,4035.5,12.06225681,8.291962968,no_plateau
+sparse,3458.5,3512,3565.5,3829.5,4002.5,8.904781938,12.25634553,no_plateau
+dead,3418.5,3489.5,3583.5,3747,4147,7.185712292,15.72485001,no_plateau

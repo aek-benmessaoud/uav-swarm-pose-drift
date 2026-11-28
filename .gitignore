@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# per-step traces (about 28 MB per run) and run logs
+**/traces/
+*.log
+*.err
+
+# regenerated previews and caches
+figures/png/
+/tmp*/

@@ -1,0 +1,17 @@
+condition,comparison,metric,n_pairs,statistic,p_raw,p_holm
+dense,bias_vs_biascap,steps_90,30,76.0,0.0007978975772857666,0.010372668504714966
+dense,bias_vs_biascap,steps_95,30,146.0,0.07672121562063694,0.6137697249650955
+dense,bias_vs_biascap,steps_99,30,107.0,0.1353498838175801,0.8120993029054806
+dense,bias_vs_biascap,final_coverage_true,30,131.5,0.06291202879912763,0.5662082591921487
+dead,bias_vs_biascap,steps_90,30,85.0,0.001718590036034584,0.018904490396380424
+dead,bias_vs_biascap,steps_95,30,124.5,0.02632121571947804,0.2632121571947804
+dead,bias_vs_biascap,steps_99,30,135.0,0.6682351417952492,1.0
+dead,bias_vs_biascap,final_coverage_true,30,165.0,0.38678946597993036,1.0
+perfect,bias_vs_biascap,steps_90,30,60.5,0.00040340234052827325,0.005647632767395825
+perfect,bias_vs_biascap,steps_95,30,35.0,7.994472980499268e-06,0.00011991709470748901
+perfect,bias_vs_biascap,steps_99,30,6.0,2.60770320892334e-08,4.172325134277344e-07
+perfect,bias_vs_biascap,final_coverage_true,30,0.0,nan,1.0
+sparse,bias_vs_biascap,steps_90,30,77.5,0.0014313117626487252,0.017175741151784704
+sparse,bias_vs_biascap,steps_95,30,151.0,0.09610157273709774,0.6727110091596842
+sparse,bias_vs_biascap,steps_99,30,107.0,0.5266812848042953,1.0
+sparse,bias_vs_biascap,final_coverage_true,30,179.5,0.2755959285568309,1.0

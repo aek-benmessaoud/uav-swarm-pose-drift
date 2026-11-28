@@ -1,0 +1,74 @@
+{
+  "generated": "2026-11-05",
+  "scope": "H1/H2 post-hoc extension to Chao-U@bias",
+  "pre_registered_reference": {
+    "hypotheses": "results/metrics/HYPOTHESES.md",
+    "campaign": "main_B, Chao-U@bias_cap vs Frontier, seeds 0-29",
+    "note": "The H1/H2 rules were pre-registered on Chao-U@bias_cap. This file documents their application to the bias variant; it does not replace the bias_cap tests."
+  },
+  "metric_definitions": {
+    "H1": "AUC of coverage_true on [0,T], C(0)=0, trapezoidal integration, divided by T; T in {6000,10000}",
+    "H2": "(1/T) * integral_0^T [C_perfect(t) - C_drift(t)] dt; T=10000",
+    "perfect_extension": "If a perfect run stops before T with 100% coverage, C_perfect=100 is carried forward to T. If it reaches T without exactly 100%, the observed coverage is used (no artificial extension).",
+    "tests": "Two-sided paired Wilcoxon signed-rank, zero_method='wilcox'; Cliff's delta with paired-bootstrap 95% CI (10000 resamples, seed 20261025); Holm within H1 (6 tests) and within H2 (3 tests)."
+  },
+  "primary": {
+    "seed_start": 0,
+    "seed_end": 29,
+    "label": "bias_core",
+    "sources": {
+      "Chao-U@bias": {
+        "perfect": "results/localization/campaign/controls_perfect/traces/raw_comm_limited@loc_perfect__Chao-U@bias",
+        "dense": "results/localization/campaign/controls_dense/traces/raw_comm_limited@ekf_dense@eps1pct_V2@filter-ci@range5m__Chao-U@bias",
+        "sparse": "results/localization/campaign/controls_sparse/traces/raw_comm_limited@ekf_sparse@eps1pct_V2@filter-ci@range5m__Chao-U@bias",
+        "dead": "results/localization/campaign/controls_dead/traces/raw_comm_limited@ekf_dead@eps1pct_V2@filter-ci@range5m__Chao-U@bias"
+      },
+      "Frontier": {
+        "perfect": "results/localization/campaign/controls_perfect/traces/raw_comm_limited@loc_perfect__Frontier",
+        "dense": "results/localization/campaign/main_B/traces/raw_comm_limited@ekf_dense@eps1pct_V2@filter-ci@range5m__Frontier",
+        "sparse": "results/localization/campaign/controls_sparse/traces/raw_comm_limited@ekf_sparse@eps1pct_V2@filter-ci@range5m__Frontier",
+        "dead": "results/localization/campaign/main_B/traces/raw_comm_limited@ekf_dead@eps1pct_V2@filter-ci@range5m__Frontier"
+      }
+    },
+    "outputs": {
+      "auc": "results/metrics/auc_coverage_bias.csv",
+      "regret": "results/metrics/drift_regret_bias.csv",
+      "tests": "results/metrics/h1_h2_bias_tests.csv"
+    }
+  },
+  "sensitivity_p30": {
+    "seed_start": 30,
+    "seed_end": 59,
+    "label": "bias_p30",
+    "sources": {
+      "Chao-U@bias": {
+        "perfect": "results/localization/campaign/p30_perfect/traces/raw_comm_limited@loc_perfect__Chao-U@bias",
+        "dense": "results/localization/campaign/p30_dense/traces/raw_comm_limited@ekf_dense@eps1pct_V2@filter-ci@range5m__Chao-U@bias",
+        "sparse": "results/localization/campaign/p30_sparse/traces/raw_comm_limited@ekf_sparse@eps1pct_V2@filter-ci@range5m__Chao-U@bias",
+        "dead": "results/localization/campaign/p30_dead/traces/raw_comm_limited@ekf_dead@eps1pct_V2@filter-ci@range5m__Chao-U@bias"
+      },
+      "Frontier": {
+        "perfect": "results/localization/campaign/p30_perfect/traces/raw_comm_limited@loc_perfect__Frontier",
+        "dense": "results/localization/campaign/p30_dense/traces/raw_comm_limited@ekf_dense@eps1pct_V2@filter-ci@range5m__Frontier",
+        "sparse": "results/localization/campaign/p30_sparse/traces/raw_comm_limited@ekf_sparse@eps1pct_V2@filter-ci@range5m__Frontier",
+        "dead": "results/localization/campaign/p30_dead/traces/raw_comm_limited@ekf_dead@eps1pct_V2@filter-ci@range5m__Frontier"
+      }
+    },
+    "outputs": {
+      "auc": "results/metrics/auc_coverage_bias_p30_30_59.csv",
+      "regret": "results/metrics/drift_regret_bias_p30_30_59.csv",
+      "tests": "results/metrics/h1_h2_bias_tests_p30_30_59.csv"
+    },
+    "notes": "Perfect traces for seeds 44 and 57 run to T=10000 and end at 99.9894736842%; they are not extended to 100%."
+  },
+  "validation": {
+    "campaign": "bias_cap_main_B",
+    "reference_auc": "results/metrics/auc_coverage.csv",
+    "reference_regret": "results/metrics/drift_regret.csv",
+    "auc_rows": 360,
+    "regret_rows": 180,
+    "auc_max_abs_diff": 0.0,
+    "regret_max_abs_diff": 4.000000330961484e-11,
+    "note": "The metric code was run on main_B bias_cap traces and reproduced the existing H1/H2 metric tables within CSV rounding."
+  }
+}

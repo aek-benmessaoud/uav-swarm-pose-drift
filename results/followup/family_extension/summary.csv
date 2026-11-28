@@ -1,0 +1,13 @@
+cond,policy,t90,t95,t99,reach99,cov,rmse
+dead,Chao-U@bias,3564.5,4875.5,9358.5,37,99.14,8.62
+dead,Chao-U@pending,3776.0,5009.5,10000.0,27,98.96,8.7
+dead,Frontier,3441.5,7402.0,10000.0,0,95.93,7.5
+dead,Least-Visited Greedy,4059.0,5455.5,10000.0,19,98.72,8.45
+dense,Chao-U@bias,3588.0,4951.5,9389.5,41,99.13,8.5
+dense,Chao-U@pending,3827.0,4979.0,9603.5,37,99.12,8.16
+dense,Frontier,3427.5,6945.5,10000.0,0,96.1,6.9
+dense,Least-Visited Greedy,4015.5,5463.0,10000.0,22,98.92,7.88
+sparse,Chao-U@bias,3547.5,5007.0,9859.0,34,99.04,8.36
+sparse,Chao-U@pending,3700.0,5134.0,9944.5,32,99.02,9.12
+sparse,Frontier,3485.0,6792.0,10000.0,0,96.23,6.93
+sparse,Least-Visited Greedy,3981.5,5298.0,10000.0,26,98.93,8.2

@@ -1,0 +1,7 @@
+block,policy,n,t90_median,t95_median,t99_median,n_censored_90,n_censored_95,n_censored_99,final_coverage_median,final_coverage_min,final_coverage_max,p_reach_99
+0-29,Chao-U@bias,30,2575.5,2760.5,2948.5,0,0,0,100,100,100,1
+0-29,Frontier,30,2493,2646.5,2826.5,0,0,0,100,100,100,1
+30-59,Chao-U@bias,30,2750.5,2944,3128,0,0,0,100,99.9894736842,100,1
+30-59,Frontier,30,2504,2654,2803,0,0,0,100,99.9894736842,100,1
+pooled,Chao-U@bias,60,2671.5,2853,3008,0,0,0,100,99.9894736842,100,1
+pooled,Frontier,60,2493.5,2646.5,2810.5,0,0,0,100,99.9894736842,100,1

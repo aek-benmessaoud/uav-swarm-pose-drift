@@ -1,0 +1,7 @@
+condition,policy,n,t90_median,n_censored_90,reach_99,p99,cov_median,belief_median,gap_pp,rmse_median,b_oracle_only_99,c_frontier_only_99,mcnemar_p_vs_frontier,n_pairs_t90,wilcoxon_p_t90_vs_frontier,t90_ratio_vs_frontier
+dense,Frontier,30,3390,0,0,0,96.1526,100,3.84737,6.8095,,,,,,
+dense,Frontier-TrueKnown,30,3429.5,0,0,0,95.8947,98.786,2.881,6.96976,0,0,1,30,0.244946,1.01165
+sparse,Frontier,30,3502.5,0,0,0,96.3421,100,3.65789,7.04434,,,,,,
+sparse,Frontier-TrueKnown,30,3467.5,0,0,0,95.8263,98.6716,2.84877,7.5803,0,0,1,30,0.262122,0.990007
+dead,Frontier,30,3427.5,0,0,0,96.1526,100,3.84737,7.59024,,,,,,
+dead,Frontier-TrueKnown,30,3489,0,0,0,96.2368,98.7558,2.56918,7.45584,0,0,1,30,0.80783,1.01794

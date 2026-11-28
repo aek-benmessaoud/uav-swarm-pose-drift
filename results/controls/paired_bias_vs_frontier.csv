@@ -1,0 +1,13 @@
+condition,method,metric,n_pairs,statistic,b,c,p_raw,p_holm
+dense,bias,steps_90,30,191.5,,,0.39902220732786,1.0
+dense,bias,final_coverage_true,30,0.0,,,1.733306644199106e-06,1.7322162331441137e-05
+dense,bias,reach_99_mcnemar,30,,25,0,5.960464477539063e-08,6.556510925292969e-07
+dead,bias,steps_90,30,147.0,,,0.0803273618221283,0.4016368091106415
+dead,bias,final_coverage_true,30,0.0,,,1.862645149230957e-09,2.2351741790771484e-08
+dead,bias,reach_99_mcnemar,30,,20,0,1.9073486328125e-06,1.7322162331441137e-05
+perfect,bias,steps_90,30,165.0,,,0.25628396376999896,1.0
+perfect,bias,final_coverage_true,30,0.0,,,nan,1.0
+perfect,bias,reach_99_mcnemar,30,,0,0,1.0,1.0
+sparse,bias,steps_90,30,104.0,,,0.007111456245183945,0.04266873747110367
+sparse,bias,final_coverage_true,30,0.0,,,1.7322162331441136e-06,1.7322162331441137e-05
+sparse,bias,reach_99_mcnemar,30,,17,0,1.52587890625e-05,0.0001068115234375

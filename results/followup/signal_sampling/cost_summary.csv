@@ -1,0 +1,13 @@
+cond,policy,n,us_per_dec,astar_per_dec,t90,cov,reach99,rmse
+dead,Chao-U@bias,10,211.964,0.288,3612.0,99.121,6,8.939
+dead,Chao-U@pending,10,113.992,0.147,3706.5,98.979,5,8.563
+dead,Frontier,10,146.987,0.581,3482.0,95.947,0,6.916
+dead,Least-Visited Greedy,10,62.148,0.0,4023.5,98.595,2,9.007
+dense,Chao-U@bias,10,216.742,0.282,3483.0,99.1,8,8.656
+dense,Chao-U@pending,10,116.901,0.152,3902.5,99.153,8,7.85
+dense,Frontier,10,151.27,0.568,3481.5,95.879,0,7.029
+dense,Least-Visited Greedy,10,62.824,0.0,4020.0,98.826,2,8.319
+sparse,Chao-U@bias,10,215.397,0.301,3543.5,99.016,6,8.171
+sparse,Chao-U@pending,10,113.387,0.14,3739.5,99.047,6,7.497
+sparse,Frontier,10,150.318,0.598,3457.0,95.568,0,6.858
+sparse,Least-Visited Greedy,10,62.552,0.0,3869.5,99.032,6,8.37

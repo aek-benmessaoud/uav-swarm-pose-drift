@@ -1,0 +1,13 @@
+policy,condition,epsilon,n_runs,anees_mean,anees_median,nees_gt_chi2_99_frac_mean,nees_gt_chi2_99_frac_median,n_missing_anees,source_file
+Chao-U@bias,dense,0.5%,30,2.56076971372,2.21135296663,0.00348833333333,5e-05,0,results\localization\campaign\sensitivity_0p5\raw_comm_limited@ekf_dense@eps0.5pct_V2@filter-ci@range5m__Chao-U@bias.csv
+Frontier,dense,0.5%,30,2.6179571263,2.17664499811,0.00304777777778,9.16666666667e-05,0,results\localization\campaign\sensitivity_0p5\raw_comm_limited@ekf_dense@eps0.5pct_V2@filter-ci@range5m__Frontier.csv
+Chao-U@bias,sparse,0.5%,30,2.65298170487,2.18243677627,0.00274444444444,0.000208333333333,0,results\localization\campaign\sensitivity_0p5\raw_comm_limited@ekf_sparse@eps0.5pct_V2@filter-ci@range5m__Chao-U@bias.csv
+Frontier,sparse,0.5%,30,2.79950703688,2.27760115912,0.00876388888889,0.000791666666667,0,results\localization\campaign\sensitivity_0p5\raw_comm_limited@ekf_sparse@eps0.5pct_V2@filter-ci@range5m__Frontier.csv
+Chao-U@bias,dead,0.5%,30,3.01239624001,2.43427015651,0.00553055555556,0.00165,0,results\localization\campaign\sensitivity_0p5\raw_comm_limited@ekf_dead@eps0.5pct_V2@filter-ci@range5m__Chao-U@bias.csv
+Frontier,dead,0.5%,30,2.93896382694,2.27639915784,0.00652,0.001525,0,results\localization\campaign\sensitivity_0p5\raw_comm_limited@ekf_dead@eps0.5pct_V2@filter-ci@range5m__Frontier.csv
+Chao-U@bias,dense,3%,30,2.40167475723,1.78612331786,0.009115,0.000625,0,results\localization\campaign\sensitivity_3\raw_comm_limited@ekf_dense@eps3pct_V2@filter-ci@range5m__Chao-U@bias.csv
+Frontier,dense,3%,30,2.42612373863,1.71097542848,0.00496833333333,0.000366666666667,0,results\localization\campaign\sensitivity_3\raw_comm_limited@ekf_dense@eps3pct_V2@filter-ci@range5m__Frontier.csv
+Chao-U@bias,sparse,3%,30,2.60593113442,2.0100086835,0.008705,0.0007,0,results\localization\campaign\sensitivity_3\raw_comm_limited@ekf_sparse@eps3pct_V2@filter-ci@range5m__Chao-U@bias.csv
+Frontier,sparse,3%,30,2.59319923664,1.84490274396,0.00670166666667,0.000408333333333,0,results\localization\campaign\sensitivity_3\raw_comm_limited@ekf_sparse@eps3pct_V2@filter-ci@range5m__Frontier.csv
+Chao-U@bias,dead,3%,30,2.57023778008,1.96433516781,0.00801944444444,0.000866666666667,0,results\localization\campaign\sensitivity_3\raw_comm_limited@ekf_dead@eps3pct_V2@filter-ci@range5m__Chao-U@bias.csv
+Frontier,dead,3%,30,2.48751181374,1.88852410493,0.00422333333333,0.0015,0,results\localization\campaign\sensitivity_3\raw_comm_limited@ekf_dead@eps3pct_V2@filter-ci@range5m__Frontier.csv

@@ -1,0 +1,7 @@
+condition,method,n,frac_reach_95,frac_reach_99,n_reach_95,n_reach_99
+dense,pending,30,1.0,0.5666666666666667,30,17
+dense,bias,30,1.0,0.8333333333333334,30,25
+dense,greedy,30,1.0,0.36666666666666664,30,11
+dead,pending,30,1.0,0.4666666666666667,30,14
+dead,bias,30,1.0,0.6666666666666666,30,20
+dead,greedy,30,1.0,0.3,30,9

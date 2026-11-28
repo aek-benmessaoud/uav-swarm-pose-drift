@@ -1,0 +1,10 @@
+block,condition,epsilon,n_pairs,n_chao_reach_99,n_frontier_reach_99,b_chao_only,c_frontier_only,concordant_both,concordant_neither,mcnemar_exact_p
+0-29,dense,1%,30,25,0,25,0,0,5,5.96046447754e-08
+0-29,sparse,1%,30,17,0,17,0,0,13,1.52587890625e-05
+0-29,dead,1%,30,20,0,20,0,0,10,1.90734863281e-06
+30-59,dense,1%,30,16,0,16,0,0,14,3.0517578125e-05
+30-59,sparse,1%,30,17,0,17,0,0,13,1.52587890625e-05
+30-59,dead,1%,30,17,0,17,0,0,13,1.52587890625e-05
+pooled,dense,1%,60,41,0,41,0,0,19,9.09494701773e-13
+pooled,sparse,1%,60,34,0,34,0,0,26,1.16415321827e-10
+pooled,dead,1%,60,37,0,37,0,0,23,1.45519152284e-11

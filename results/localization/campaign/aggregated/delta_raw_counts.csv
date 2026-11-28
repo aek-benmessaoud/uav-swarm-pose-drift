@@ -1,0 +1,7 @@
+epsilon,condition,n_pairs,chao_better,chao_worse,ties,delta_paired,delta_unpaired,source_file
+1,dense,30,4,26,0,-0.7333333333333333,0.7333333333333333,main_B.csv
+1,sparse,30,4,26,0,-0.7333333333333333,0.7177777777777777,main_B.csv
+1,dead,30,6,24,0,-0.6,0.59,main_B.csv
+3,dense,30,21,9,0,0.4,-0.3377777777777778,sensitivity_3.csv
+3,sparse,30,23,7,0,0.5333333333333333,-0.5444444444444444,sensitivity_3.csv
+3,dead,30,20,10,0,0.3333333333333333,-0.3055555555555556,sensitivity_3.csv

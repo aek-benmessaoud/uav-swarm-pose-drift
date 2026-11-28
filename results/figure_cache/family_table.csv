@@ -1,0 +1,37 @@
+epsilon,condition,policy,t90_median,ratio_vs_frontier,p99,n,n_censored_90,source
+0.5%,dense,Frontier,3210.5,1,0,30,0,sensitivity_0p5
+0.5%,dense,Chao-U@bias,3172,0.988008,1,30,0,sensitivity_0p5
+0.5%,dense,Chao-U@pending,3598,1.1207,0.933333,30,0,sensitivity_0p5
+0.5%,dense,Least-Visited Greedy,3599.5,1.12116,0.966667,30,0,sensitivity_0p5
+0.5%,sparse,Frontier,3131,1,0,30,0,sensitivity_0p5
+0.5%,sparse,Chao-U@bias,3211.5,1.02571,0.9,30,0,sensitivity_0p5
+0.5%,sparse,Chao-U@pending,3548,1.13318,0.933333,30,0,sensitivity_0p5
+0.5%,sparse,Least-Visited Greedy,3614.5,1.15442,0.933333,30,0,sensitivity_0p5
+0.5%,dead,Frontier,3232,1,0.0333333,30,0,sensitivity_0p5
+0.5%,dead,Chao-U@bias,3255,1.00712,0.966667,30,0,sensitivity_0p5
+0.5%,dead,Chao-U@pending,3646,1.12809,0.933333,30,0,sensitivity_0p5
+0.5%,dead,Least-Visited Greedy,3541,1.09561,0.966667,30,0,sensitivity_0p5
+1%,dense,Frontier,3474.5,1,0,30,0,main_B
+1%,dense,Chao-U@bias,3496,1.00619,0.833333,30,0,controls_dense
+1%,dense,Chao-U@pending,3856.5,1.10994,0.566667,30,0,controls_dense
+1%,dense,Least-Visited Greedy,3975,1.14405,0.366667,30,0,controls_dense
+1%,sparse,Frontier,3419,1,0,30,0,controls_sparse
+1%,sparse,Chao-U@bias,3533,1.03334,0.566667,30,0,controls_sparse
+1%,sparse,Chao-U@pending,3698,1.0816,0.633333,30,0,controls_sparse
+1%,sparse,Least-Visited Greedy,3895.5,1.13937,0.533333,30,0,controls_sparse
+1%,dead,Frontier,3473.5,1,0,30,0,main_B
+1%,dead,Chao-U@bias,3546,1.02087,0.666667,30,0,controls_dead
+1%,dead,Chao-U@pending,3762.5,1.0832,0.466667,30,0,controls_dead
+1%,dead,Least-Visited Greedy,4078,1.17403,0.3,30,0,controls_dead
+3%,dense,Frontier,5575.5,1,0,30,0,sensitivity_3
+3%,dense,Chao-U@bias,5095,0.913819,0,30,1,sensitivity_3
+3%,dense,Chao-U@pending,5143,0.922428,0,30,0,ekf_dense
+3%,dense,Least-Visited Greedy,5406.5,0.969689,0,30,0,ekf_dense
+3%,sparse,Frontier,5811,1,0,30,3,sensitivity_3
+3%,sparse,Chao-U@bias,5070.5,0.872569,0,30,0,sensitivity_3
+3%,sparse,Chao-U@pending,5274,0.907589,0,30,0,ekf_sparse
+3%,sparse,Least-Visited Greedy,5748,0.989158,0,30,0,ekf_sparse
+3%,dead,Frontier,5771,1,0,30,1,sensitivity_3
+3%,dead,Chao-U@bias,5146,0.8917,0,30,0,sensitivity_3
+3%,dead,Chao-U@pending,5477,0.949056,0,30,0,ekf_dead
+3%,dead,Least-Visited Greedy,5636,0.976607,0,30,0,ekf_dead

@@ -1,0 +1,26 @@
+cell_size_m: 1.0
+v_physical_mps: 5.0
+v_nominal_sim_cells_per_step: 1.0
+reference_error_epsilon: 0.01
+sigma_p_m: 0.05
+sigma_psi_rad: 0.00121557873049677
+sigma_range_m: 0.10
+# Calibrated dead-reckoning noise pairs, one per reference-error epsilon.
+# These are measured outputs (1000 trajectories, fixed seed); they are NOT
+# scaled from the 1% row. sigma_p is per axis and per step (metres).
+epsilon_pairs:
+  0.005:
+    sigma_p_m: 0.025
+    sigma_psi_rad: 0.0005928411540250282
+  0.01:
+    sigma_p_m: 0.05
+    sigma_psi_rad: 0.00121557873049677
+  0.03:
+    sigma_p_m: 0.15
+    sigma_psi_rad: 0.003839556201588032
+initial_covariance:
+  x_m2: 0.0001
+  y_m2: 0.0001
+  theta_rad2: 0.0001
+grid_rows: 100
+grid_cols: 100

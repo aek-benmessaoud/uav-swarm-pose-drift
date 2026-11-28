@@ -1,0 +1,5 @@
+condition,method,rmse_med_at_own_t90,rmse_med_at_own_t95
+dense,bias,6.332605516899417,6.348074432185538
+dead,bias,6.060513168704267,6.156845377512239
+perfect,bias,0.0,0.0
+sparse,bias,5.781833767886417,6.425841900329452

@@ -1,0 +1,204 @@
+{
+  "generated_utc": "2026-11-05T21:39:41.182672+00:00",
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "pandas": "3.0.2",
+  "scipy": "1.17.1",
+  "blocks": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A6",
+    "B",
+    "C-summary",
+    "D",
+    "E",
+    "F"
+  ],
+  "deferred": {
+    "A5": "H1/H2 Cliff delta + pooled: deferred by decision (sanity clause arbitration)",
+    "C": "K sweep 360 runs: needs --adaptive-k flag, not launched"
+  },
+  "mirrors_skipped": [
+    "results/metrics/bias_consolidated/ (Block A literal path)",
+    "results/reinforcement_ras/B6_naive_dense/raw/ (Block B literal path; no run needed, the 30/30 raw already lives in results/localization/p3_filter/naive_dense/)"
+  ],
+  "naive_summary": {
+    "source_file": "results\\localization\\p3_filter\\naive_dense\\raw_comm_limited@ekf_dense@eps1pct_V2@filter-naive@range5m__Chao-U@bias.csv",
+    "sha256": "690dff3567ee7636a7ad586364b46ecc891c4a28e8e275f524262191ba5f5290",
+    "n_rows": 30,
+    "n_distinct_seeds": 30,
+    "seed_min": 0,
+    "seed_max": 29,
+    "n_censored": 6,
+    "n_reaching_90": 24,
+    "anees_median_of_run_medians": 273.5236491635512,
+    "anees_median_min": 49.71537628625704,
+    "anees_median_max": 11828.461248144138,
+    "anees_mean_median_of_run_means": 14577.065232419594,
+    "final_coverage_min": 81.62105263157895,
+    "final_coverage_median": 95.14736842105262,
+    "final_coverage_max": 99.4421052631579,
+    "censored_runs": [
+      {
+        "run": 3,
+        "final_coverage_true": 81.62105263157895
+      },
+      {
+        "run": 5,
+        "final_coverage_true": 86.07368421052631
+      },
+      {
+        "run": 6,
+        "final_coverage_true": 89.18947368421053
+      },
+      {
+        "run": 10,
+        "final_coverage_true": 84.52631578947368
+      },
+      {
+        "run": 26,
+        "final_coverage_true": 89.5578947368421
+      },
+      {
+        "run": 29,
+        "final_coverage_true": 89.5578947368421
+      }
+    ],
+    "config_fingerprint": {
+      "loc_error_epsilon": [
+        "0.01"
+      ],
+      "map_obstacle_rule": [
+        "V2"
+      ],
+      "range_measurement_range_m": [
+        "5.0"
+      ],
+      "loc_condition": [
+        "loc_ekf_dense"
+      ],
+      "chao_version": [
+        "bias"
+      ],
+      "sigma_p_m": [
+        "0.05"
+      ],
+      "sigma_psi_rad": [
+        "0.0012155787304967"
+      ]
+    },
+    "config_homogeneous": true
+  },
+  "anees_missing": [],
+  "reconciliation": {
+    "dense@1%": {
+      "median_frontier": 3474.5,
+      "median_utility": 3441.0,
+      "delta_pct": -0.964167506115988,
+      "wilcoxon_p": 0.4224451157000655,
+      "n_pairs": 30
+    },
+    "sparse@1%": {
+      "median_frontier": 3419.0,
+      "median_utility": 3551.0,
+      "delta_pct": 3.860778005264697,
+      "wilcoxon_p": 0.3764468783964986,
+      "n_pairs": 30
+    },
+    "dead@1%": {
+      "median_frontier": 3473.5,
+      "median_utility": 3575.0,
+      "delta_pct": 2.9221246581258096,
+      "wilcoxon_p": 0.8050424244652399,
+      "n_pairs": 30
+    },
+    "dense@3%": {
+      "median_frontier": 5575.5,
+      "median_utility": 5261.5,
+      "delta_pct": -5.631781902968344,
+      "wilcoxon_p": 0.00023163668811321259,
+      "n_pairs": 30
+    },
+    "sparse@3%": {
+      "median_frontier": 5878.5,
+      "median_utility": 4983.0,
+      "delta_pct": -15.233477928042868,
+      "wilcoxon_p": 8.372962474822998e-05,
+      "n_pairs": 30
+    },
+    "dead@3%": {
+      "median_frontier": 5807.5,
+      "median_utility": 5155.5,
+      "delta_pct": -11.226861816616445,
+      "wilcoxon_p": 0.020409412682056427,
+      "n_pairs": 30
+    }
+  },
+  "sanity": [
+    {
+      "check": "A2 n_reach_99 Chao-U@bias dense 0-29",
+      "computed": 25,
+      "reference": 25,
+      "status": "PASS"
+    },
+    {
+      "check": "A2 n_reach_99 Frontier dense 0-29",
+      "computed": 0,
+      "reference": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "A2 n_reach_99 Chao-U@bias sparse 0-29",
+      "computed": 17,
+      "reference": 17,
+      "status": "PASS"
+    },
+    {
+      "check": "A2 n_reach_99 Frontier sparse 0-29",
+      "computed": 0,
+      "reference": 0,
+      "status": "PASS"
+    },
+    {
+      "check": "A2 n_reach_99 Chao-U@bias dead 0-29",
+      "computed": 20,
+      "reference": 20,
+      "status": "PASS"
+    },
+    {
+      "check": "A2 n_reach_99 Frontier dead 0-29",
+      "computed": 0,
+      "reference": 0,
+      "status": "PASS"
+    }
+  ],
+  "config_mismatches": [
+    {
+      "param": "sigma_psi_rad_per_step (epsilon=1%)",
+      "paper_appendix_value": "0.175 rad/s (about 10 deg/s) / 0.035 rad/step",
+      "sim_value": "0.00121557873049677 rad/step"
+    },
+    {
+      "param": "P0_theta_rad2",
+      "paper_appendix_value": "1.2e-3 rad^2",
+      "sim_value": "0.0001"
+    },
+    {
+      "param": "epsilon_pair_0.5%",
+      "paper_appendix_value": "not listed in Appendix C",
+      "sim_value": "sigma_p=0.025 m/step, sigma_psi=0.00059284115402502818 rad/step"
+    },
+    {
+      "param": "epsilon_pair_1%",
+      "paper_appendix_value": "not listed in Appendix C",
+      "sim_value": "sigma_p=0.05 m/step, sigma_psi=0.00121557873049677 rad/step"
+    },
+    {
+      "param": "epsilon_pair_3%",
+      "paper_appendix_value": "not listed in Appendix C",
+      "sim_value": "sigma_p=0.15 m/step, sigma_psi=0.0038395562015880319 rad/step"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+method,condition,seed,siren_final
+Chao-U,perfect,0,1.0
+Frontier,perfect,0,0.9006
+Chao-U,perfect,1,0.99995
+Frontier,perfect,1,0.9540666666666667
+Chao-U,perfect,2,1.0
+Frontier,perfect,2,0.9987499999999999
+Chao-U,perfect,3,1.0
+Frontier,perfect,3,0.9716666666666667
+Chao-U,perfect,4,1.0
+Frontier,perfect,4,0.85765

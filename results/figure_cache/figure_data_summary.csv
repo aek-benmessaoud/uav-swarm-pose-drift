@@ -1,0 +1,7 @@
+policy,condition,n,t90_median,p99,final_cov_median,final_rmse_median
+Chao-U,dense,60,3588.5,0.683333,99.1316,8.50422
+Chao-U,sparse,60,3548,0.566667,99.0421,8.36072
+Chao-U,dead,60,3565,0.616667,99.1368,8.61967
+Nearest-frontier,dense,60,3428,0,96.1,6.9038
+Nearest-frontier,sparse,60,3485.5,0,96.2316,6.92971
+Nearest-frontier,dead,60,3442.5,0,95.9263,7.49609
