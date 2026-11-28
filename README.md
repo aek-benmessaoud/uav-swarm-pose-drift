@@ -82,11 +82,13 @@ Three levels, from fastest to slowest:
 
 2. **Figures** (minutes).
 
-       python scripts/figures/build_figures.py          # figures 1-6
-       python scripts/figures/build_family_figure.py    # figure 7
-       python scripts/figures/fig_pareto.py             # figure 8
-       python scripts/figures/fig_stopping.py           # figure 9
-       python scripts/figures/fig_environments.py       # figure 10
+       python scripts/figures/fig_mechanism.py          # fig0_mechanism.pdf
+       python scripts/figures/build_figures.py          # fig1-fig6 (paper: fig1, fig2, fig3, fig5)
+       python scripts/figures/fig_ledger_maps.py        # fig_ledger_maps.pdf
+       python scripts/figures/build_family_figure.py    # fig7_family.pdf
+       python scripts/figures/fig_pareto.py             # fig8_pareto.pdf
+       python scripts/figures/fig_stopping.py           # fig9_stopping.pdf
+       python scripts/figures/fig_environments.py       # fig10_envs.pdf
 
 3. **Simulations** (hours). Every per-run CSV in `results/` is produced by a
    named cell:

@@ -18,29 +18,30 @@ follow-up batches by `python scripts/followup/run_batch.py --list`.
 
 | Section / item | Data | Command | Simulation |
 |---|---|---|---|
+| Mechanism schematic (introduction), `fig0_mechanism.pdf` | none (illustrative) | `python scripts/figures/fig_mechanism.py` | none |
 | Perfect-localization control | `results/summary/perfect_localization.csv` | `python analysis/summary_tables.py` | batches `main`, `confirmatory`, `revisit_family` |
 | Pre-specified families F1-F3, ANEES, non-inferiority (main campaign) | `results/localization/campaign/{main_B,sensitivity_*,v1_ablation,a_optimistic}` | `python analysis/campaign_stop_table.py` | batch `main` |
-| Localization trade-off, Fig. 1 (coverage vs time) | `results/figure_cache/series.npz` | `python scripts/figures/build_figures.py` | batches `main`, `confirmatory`, `revisit_family` (traces) |
+| Localization trade-off, `fig1_coverage_vs_time.pdf` | `results/figure_cache/series.npz` | `python scripts/figures/build_figures.py` | batches `main`, `confirmatory`, `revisit_family` (traces) |
 | Belief gap table | `results/diagnostics/belief_gap/` | `python analysis/belief_gap.py` (needs traces) | batch `revisit_family`, `experiments/run_jaccard_maps.py` |
-| Equal-time analysis, Fig. 5 (RMSE) | `results/diagnostics/mobility_mechanism/`, `results/figure_cache/series.npz` | `python analysis/mobility_mechanism.py` (needs traces), `build_figures.py` | batches `main`, `confirmatory`, `revisit_family` |
+| Equal-time analysis, `fig5_rmse.pdf` | `results/diagnostics/mobility_mechanism/`, `results/figure_cache/series.npz` | `python analysis/mobility_mechanism.py` (needs traces), `build_figures.py` | batches `main`, `confirmatory`, `revisit_family` |
 | Frontier fallback mechanism | `results/analysis/frontier_mechanism/` | `python experiments/run_mechanism_trace.py`, then `python analysis/frontier_mechanism.py` | replays |
 | Oracle table (Frontier-TrueKnown) | `results/diagnostics/oracle_trueknown_*/` | `python analysis/oracle_trueknown.py --dest oracle_trueknown_0_29` (and `_30_59`) | batch `oracle` |
-| Visit-ledger table and Fig. 3 | `results/diagnostics/ledger/`, `results/figure_cache/series.npz` | `python analysis/ledger_diagnostics.py`, `build_figures.py` | batch `ledger` |
+| Visit-ledger table, `fig3_belief_vs_true.pdf`, `fig_ledger_maps.pdf` | `results/diagnostics/ledger/`, `results/figure_cache/series.npz` | `python analysis/ledger_diagnostics.py`, `build_figures.py`, `python scripts/figures/fig_ledger_maps.py` | batch `ledger` |
 | Ledger-repair oracle | `results/followup/ledger_repair/runs.csv` | `python scripts/followup/analyze.py ledger_repair` | follow-up `ledger_repair` |
 | H1 and H2 tables (AUC, drift regret) | `results/metrics/`, `results/summary/h1_h2/` | `python analysis/h1_h2_blocks.py` (needs traces); tests only: `python analysis/h1_h2_tests.py --help` | batches `main`, `confirmatory`, `revisit_family` |
-| Threshold-regime table, Fig. 2 | `results/summary/ekf_conditions.csv`, `coverage_ceilings.csv` | `python analysis/summary_tables.py`, `build_figures.py` | as above |
+| Threshold-regime table, `fig2_speed_completeness.pdf` | `results/summary/ekf_conditions.csv`, `coverage_ceilings.csv` | `python analysis/summary_tables.py`, `build_figures.py` | as above |
 | McNemar table (reaching 99 %) | `results/summary/mcnemar_reach99.csv`, `results/metrics/coverage_99_bias.csv` | `python analysis/summary_tables.py`, `python analysis/coverage_99.py` | as above |
 | Threshold sweep of the main campaign | `results/localization/campaign/aggregated/` | `python scripts/aggregate/campaign_tables.py`, `python analysis/threshold_crossover.py` | batch `main` |
-| Robustness to epsilon, revisit-family table, Fig. 7 | campaign CSVs, `results/figure_cache/family_table.csv` | `python scripts/figures/build_family_figure.py` | batch `revisit_family` |
+| Robustness to epsilon, revisit-family table, `fig7_family.pdf` | campaign CSVs, `results/figure_cache/family_table.csv` | `python scripts/figures/build_family_figure.py` | batch `revisit_family` |
 | K sensitivity table | `results/k_sensitivity/` | `python analysis/k_sensitivity.py` | batch `k_sweep` |
 | Stronger baselines, 60 seeds | `results/followup/{family_extension,frontier_baselines}/` | `python scripts/followup/analyze.py reproduction family_extension frontier_baselines` | follow-up `reproduction`, `signal_sampling`, `family_extension`, `frontier_baselines`; Frontier-Utility cells: batch `frontier_utility` |
-| Stopping table, Fig. 9 | `results/followup/signal_extension/`, `results/followup/stopping/stop_per_run.csv` | `python scripts/followup/analyze.py signal_extension stopping`, `python scripts/figures/fig_stopping.py` | follow-up `signal_sampling`, `signal_extension` |
+| Stopping table, `fig9_stopping.pdf` | `results/followup/signal_extension/`, `results/followup/stopping/stop_per_run.csv` | `python scripts/followup/analyze.py signal_extension stopping`, `python scripts/figures/fig_stopping.py` | follow-up `signal_sampling`, `signal_extension` |
 | Matched-time stopping table | `results/followup/stopping/matched_time.csv` | `python scripts/followup/analyze.py stopping` | as above |
 | Decision cost | `results/followup/signal_sampling/cost_summary.csv` | `python scripts/followup/analyze.py signal_sampling` | follow-up `signal_sampling` |
-| Position-fix table, Fig. 8 | `results/followup/{fix_calibrated,frontier_revisit_fix,fix_scale_sweep,frontier_ua}/` | `python scripts/followup/analyze.py fix_calibrated frontier_revisit_fix fix_scale_sweep frontier_ua`, `python scripts/figures/fig_pareto.py` | follow-up batches of the same names, `fix_uncalibrated` |
+| Position-fix table, `fig8_pareto.pdf` | `results/followup/{fix_calibrated,frontier_revisit_fix,fix_scale_sweep,frontier_ua}/` | `python scripts/followup/analyze.py fix_calibrated frontier_revisit_fix fix_scale_sweep frontier_ua`, `python scripts/figures/fig_pareto.py` | follow-up batches of the same names, `fix_uncalibrated` |
 | Heading-bias table | `results/followup/heading_bias_k1/`, `heading_bias_k4/` | `python scripts/followup/analyze.py heading_bias_k1 heading_bias_k4` | follow-up batches of the same names |
 | Rendezvous pilot | `results/followup/rendezvous_pilot/pilot.csv` | | follow-up `rendezvous_pilot` |
-| Other environments table, Fig. 10 | `results/followup/environments/` | `python scripts/followup/analyze.py environments`, `python scripts/figures/fig_environments.py` | follow-up `environments` |
+| Other environments table, `fig10_envs.pdf` | `results/followup/environments/` | `python scripts/followup/analyze.py environments`, `python scripts/figures/fig_environments.py` | follow-up `environments` |
 
 ## Appendix
 
